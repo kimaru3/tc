@@ -1,0 +1,11 @@
+{
+  "display_name": "THE CHAMBER · Privé",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "THE CHAMBER",
+  "version": "1.0.0",
+  "auto_update": false
+}
